@@ -1,5 +1,3 @@
-Absolutely — let’s build this from the ground up, not just “copy this code and pray.”
-
 A TCP server in C++ is one of those things that feels scary at first because the API looks ancient and mildly offended by your existence. But the underlying idea is actually clean.
 
 ---
